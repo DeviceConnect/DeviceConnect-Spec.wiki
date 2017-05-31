@@ -1,1 +1,2 @@
-Welcome to the DeviceConnect-Spec wiki!
+## 目次
+- [[Device Connect API リファレンス|Device-Connect-API-Reference]]
