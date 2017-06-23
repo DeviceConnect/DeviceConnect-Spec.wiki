@@ -5,30 +5,30 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-mediastreamrecording-mediarecorder">GET /gotapi/mediaStreamRecording/mediaRecorder</a></td><td>スマートデバイスから使用可能なレコーダーの一覧を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-mutetrack">PUT /gotapi/mediaStreamRecording/muteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート依頼を送る。</td></tr>
-        <tr><td><a href="#get--gotapi-mediastreamrecording-onphoto">GET /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-onphoto">PUT /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-mediastreamrecording-onphoto">DELETE /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediastreamrecording-onrecordingchange">GET /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-onrecordingchange">PUT /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-mediastreamrecording-onrecordingchange">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-mediastreamrecording-options">GET /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-options">PUT /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを設定する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-pause">PUT /gotapi/mediaStreamRecording/pause</a></td><td>スマートデバイスに対して動画撮影または音声録音の一時停止依頼を送る。</td></tr>
-        <tr><td><a href="#get--gotapi-mediastreamrecording-preview">GET /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-preview">PUT /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-mediastreamrecording-preview">DELETE /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を停止する。</td></tr>
-        <tr><td><a href="#post--gotapi-mediastreamrecording-record">POST /gotapi/mediaStreamRecording/record</a></td><td>スマートデバイスに対して、動画撮影や音声録音の開始リクエストを送る。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-resume">PUT /gotapi/mediaStreamRecording/resume</a></td><td>スマートデバイスに対して一時停止状態にある動画撮影または音声録音の再開リクエストを送る。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-stop">PUT /gotapi/mediaStreamRecording/stop</a></td><td>スマートデバイスに対して動画撮影または音声録音の終了リクエストを送る。</td></tr>
-        <tr><td><a href="#post--gotapi-mediastreamrecording-takephoto">POST /gotapi/mediaStreamRecording/takePhoto</a></td><td>スマートデバイスに対して写真撮影リクエストを送る。</td></tr>
-        <tr><td><a href="#put--gotapi-mediastreamrecording-unmutetrack">PUT /gotapi/mediaStreamRecording/unmuteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート解除依頼を送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingMediaRecorderGet">GET /gotapi/mediaStreamRecording/mediaRecorder</a></td><td>スマートデバイスから使用可能なレコーダーの一覧を取得する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingMuteTrackPut">PUT /gotapi/mediaStreamRecording/muteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート依頼を送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOnPhotoGet">GET /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを取得する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOnPhotoPut">PUT /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを開始する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOnPhotoDelete">DELETE /gotapi/mediaStreamRecording/onPhoto</a></td><td>スマートデバイスの写真撮影通知イベントを停止する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOnRecordingChangeGet">GET /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを取得する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOnRecordingChangePut">PUT /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを開始する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOnRecordingChangeDelete">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a></td><td>スマートデバイスでの写真撮影、動画撮影または音声録音の状態変化通知イベントを停止する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOptionsGet">GET /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを取得する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingOptionsPut">PUT /gotapi/mediaStreamRecording/options</a></td><td>スマートデバイスからサポートしている写真撮影、動画撮影や音声録音のオプションを設定する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingPausePut">PUT /gotapi/mediaStreamRecording/pause</a></td><td>スマートデバイスに対して動画撮影または音声録音の一時停止依頼を送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingPreviewGet">GET /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を取得する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingPreviewPut">PUT /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を開始する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingPreviewDelete">DELETE /gotapi/mediaStreamRecording/preview</a></td><td>スマートデバイスでの動画撮影中に、動画のプレビュー画像を受信を停止する。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingRecordPost">POST /gotapi/mediaStreamRecording/record</a></td><td>スマートデバイスに対して、動画撮影や音声録音の開始リクエストを送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingResumePut">PUT /gotapi/mediaStreamRecording/resume</a></td><td>スマートデバイスに対して一時停止状態にある動画撮影または音声録音の再開リクエストを送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingStopPut">PUT /gotapi/mediaStreamRecording/stop</a></td><td>スマートデバイスに対して動画撮影または音声録音の終了リクエストを送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingTakePhotoPost">POST /gotapi/mediaStreamRecording/takePhoto</a></td><td>スマートデバイスに対して写真撮影リクエストを送る。</td></tr>
+        <tr><td><a href="#mediaStreamRecordingUnmuteTrackPut">PUT /gotapi/mediaStreamRecording/unmuteTrack</a></td><td>スマートデバイスに対して動画撮影や音声録音のミュート解除依頼を送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-mediastreamrecording-mediarecorder">GET /gotapi/mediaStreamRecording/mediaRecorder</a>
+## <a name="mediaStreamRecordingMediaRecorderGet">GET /gotapi/mediaStreamRecording/mediaRecorder</a>
 
 ### 種別
 one-shot
@@ -47,27 +47,27 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="3">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="3">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="3">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="3">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="3">recorders</td><td>array(object)</td><td>Yes</td><td><b>レコーダーリスト</b><br>レコーダー情報の配列。</td></tr>
-        <tr><td></td><td colspan="2">id</td><td>string</td><td>Yes</td><td><b>レコーダーID</b><br>レコーダーを識別するID。</td></tr>
-        <tr><td></td><td colspan="2">name</td><td>string</td><td>Yes</td><td><b>レコーダー名</b><br>レコーダー名。</td></tr>
-        <tr><td></td><td colspan="2">state</td><td>string</td><td>Yes</td><td><b>レコーダーの状態</b><br>レコーダーの状態。</td></tr>
-        <tr><td></td><td colspan="2">mimeType</td><td>string</td><td>Yes</td><td><b>MIME Type</b><br>レコーダーのエンコードするタイプ。</td></tr>
-        <tr><td></td><td colspan="2">config</td><td>string</td><td>Yes</td><td><b>コンフィグ</b><br>カメラに設定がある場合には、ここに文字列としてデータが格納されている。</td></tr>
-        <tr><td></td><td colspan="2">imageWidth</td><td>integer</td><td>No</td><td><b>画像の横幅</b><br>レコーダーの現在の横幅。単位はピクセル。録音の場合は省略可。</td></tr>
-        <tr><td></td><td colspan="2">imageHeight</td><td>integer</td><td>No</td><td><b>画像の縦幅</b><br>レコーダーの現在の縦幅。単位はピクセル。録音の場合は省略可。</td></tr>
-        <tr><td></td><td colspan="2">previewWidth</td><td>integer</td><td>No</td><td><b>プレビューの横幅</b><br>プレビューの現在の横幅。単位はピクセル。録音の場合は省略可。</td></tr>
-        <tr><td></td><td colspan="2">previewHeight</td><td>integer</td><td>No</td><td><b>プレビューの縦幅</b><br>プレビューの現在の縦幅。単位はピクセル。録音の場合は省略可。</td></tr>
-        <tr><td></td><td colspan="2">previewMaxFrameRate</td><td>float</td><td>No</td><td><b>プレビューの最大フレームレート</b><br>現在のプレビューのフレームレートの最大値。単位はfps。録音の場合は省略可。</td></tr>
-        <tr><td></td><td colspan="2">audio</td><td>object</td><td>No</td><td><b>音声情報</b><br>録音する音声に関する情報。</td></tr>
-        <tr><td></td><td></td><td colspan="1">channels</td><td>integer</td><td>Yes</td><td><b>チャンネル数</b><br>音声のチャンネル数。</td></tr>
-        <tr><td></td><td></td><td colspan="1">sampleRate</td><td>float</td><td>Yes</td><td><b>サンプルレート</b><br>音声のサンプルレート。単位はHz。</td></tr>
-        <tr><td></td><td></td><td colspan="1">sampleSize</td><td>integer</td><td>Yes</td><td><b>サンプルサイズ</b><br>音声のサンプルサイズ。単位はビット。</td></tr>
-        <tr><td></td><td></td><td colspan="1">blockSize</td><td>integer</td><td>Yes</td><td><b>ブロックサイズ</b><br>音声のブロックサイズ。単位はバイト。</td></tr>
-        <tr><td colspan="3">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="3">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="3">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="3">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="3">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="3">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="3">レコーダーリスト</td><td>recorders</td><td>array(object)</td><td>Yes</td><td>レコーダー情報の配列。</td></tr>
+        <tr><td></td><td colspan="2">レコーダーID</td><td>id</td><td>string</td><td>Yes</td><td>レコーダーを識別するID。</td></tr>
+        <tr><td></td><td colspan="2">レコーダー名</td><td>name</td><td>string</td><td>Yes</td><td>レコーダー名。</td></tr>
+        <tr><td></td><td colspan="2">レコーダーの状態</td><td>state</td><td>string</td><td>Yes</td><td>レコーダーの状態。</td></tr>
+        <tr><td></td><td colspan="2">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>レコーダーのエンコードするタイプ。</td></tr>
+        <tr><td></td><td colspan="2">コンフィグ</td><td>config</td><td>string</td><td>Yes</td><td>カメラに設定がある場合には、ここに文字列としてデータが格納されている。</td></tr>
+        <tr><td></td><td colspan="2">画像の横幅</td><td>imageWidth</td><td>integer</td><td>No</td><td>レコーダーの現在の横幅。単位はピクセル。録音の場合は省略可。</td></tr>
+        <tr><td></td><td colspan="2">画像の縦幅</td><td>imageHeight</td><td>integer</td><td>No</td><td>レコーダーの現在の縦幅。単位はピクセル。録音の場合は省略可。</td></tr>
+        <tr><td></td><td colspan="2">プレビューの横幅</td><td>previewWidth</td><td>integer</td><td>No</td><td>プレビューの現在の横幅。単位はピクセル。録音の場合は省略可。</td></tr>
+        <tr><td></td><td colspan="2">プレビューの縦幅</td><td>previewHeight</td><td>integer</td><td>No</td><td>プレビューの現在の縦幅。単位はピクセル。録音の場合は省略可。</td></tr>
+        <tr><td></td><td colspan="2">プレビューの最大フレームレート</td><td>previewMaxFrameRate</td><td>float</td><td>No</td><td>現在のプレビューのフレームレートの最大値。単位はfps。録音の場合は省略可。</td></tr>
+        <tr><td></td><td colspan="2">音声情報</td><td>audio</td><td>object</td><td>No</td><td>録音する音声に関する情報。</td></tr>
+        <tr><td></td><td></td><td colspan="1">チャンネル数</td><td>channels</td><td>integer</td><td>Yes</td><td>音声のチャンネル数。</td></tr>
+        <tr><td></td><td></td><td colspan="1">サンプルレート</td><td>sampleRate</td><td>float</td><td>Yes</td><td>音声のサンプルレート。単位はHz。</td></tr>
+        <tr><td></td><td></td><td colspan="1">サンプルサイズ</td><td>sampleSize</td><td>integer</td><td>Yes</td><td>音声のサンプルサイズ。単位はビット。</td></tr>
+        <tr><td></td><td></td><td colspan="1">ブロックサイズ</td><td>blockSize</td><td>integer</td><td>Yes</td><td>音声のブロックサイズ。単位はバイト。</td></tr>
     </tbody>
 </table>
 
@@ -134,7 +134,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-mutetrack">PUT /gotapi/mediaStreamRecording/muteTrack</a>
+## <a name="mediaStreamRecordingMuteTrackPut">PUT /gotapi/mediaStreamRecording/muteTrack</a>
 
 ### 種別
 one-shot
@@ -156,11 +156,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -171,7 +171,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediastreamrecording-onphoto">GET /gotapi/mediaStreamRecording/onPhoto</a>
+## <a name="mediaStreamRecordingOnPhotoGet">GET /gotapi/mediaStreamRecording/onPhoto</a>
 
 ### 種別
 one-shot
@@ -190,15 +190,15 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">photo</td><td>object</td><td>Yes</td><td><b>写真データ</b><br>撮影された写真データ。</td></tr>
-        <tr><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td><b>URI</b><br>撮影された写真のURI。</td></tr>
-        <tr><td></td><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイルパス</b><br>ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。File APIで使用可能。</td></tr>
-        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MIME Type</b><br>撮影された写真のMIME Type。動画・音声を識別するために使用する。</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">写真データ</td><td>photo</td><td>object</td><td>Yes</td><td>撮影された写真データ。</td></tr>
+        <tr><td></td><td colspan="1">URI</td><td>uri</td><td>string</td><td>No</td><td>撮影された写真のURI。</td></tr>
+        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。File APIで使用可能。</td></tr>
+        <tr><td></td><td colspan="1">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>撮影された写真のMIME Type。動画・音声を識別するために使用する。</td></tr>
     </tbody>
 </table>
 
@@ -211,7 +211,7 @@ one-shot
   "path" : "Dummy Path"
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-onphoto">PUT /gotapi/mediaStreamRecording/onPhoto</a>
+## <a name="mediaStreamRecordingOnPhotoPut">PUT /gotapi/mediaStreamRecording/onPhoto</a>
 
 ### 種別
 event
@@ -231,11 +231,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -249,15 +249,15 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">photo</td><td>object</td><td>Yes</td><td><b>写真データ</b><br>撮影された写真データ。</td></tr>
-        <tr><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td><b>URI</b><br>撮影された写真のURI。</td></tr>
-        <tr><td></td><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイルパス</b><br>ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。File APIで使用可能。</td></tr>
-        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MIME Type</b><br>撮影された写真のMIME Type。動画・音声を識別するために使用する。</td></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td><b>アトリビュート名</b><br></td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td><b>サービスID</b><br></td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td><b>インターフェース名</b><br></td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td><b>プロファイル名</b><br></td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">写真データ</td><td>photo</td><td>object</td><td>Yes</td><td>撮影された写真データ。</td></tr>
+        <tr><td></td><td colspan="1">URI</td><td>uri</td><td>string</td><td>No</td><td>撮影された写真のURI。</td></tr>
+        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに異なる。File APIで使用可能。</td></tr>
+        <tr><td></td><td colspan="1">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>撮影された写真のMIME Type。動画・音声を識別するために使用する。</td></tr>
     </tbody>
 </table>
 
@@ -273,7 +273,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-mediastreamrecording-onphoto">DELETE /gotapi/mediaStreamRecording/onPhoto</a>
+## <a name="mediaStreamRecordingOnPhotoDelete">DELETE /gotapi/mediaStreamRecording/onPhoto</a>
 
 ### 種別
 event
@@ -292,11 +292,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -307,7 +307,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediastreamrecording-onrecordingchange">GET /gotapi/mediaStreamRecording/onRecordingChange</a>
+## <a name="mediaStreamRecordingOnRecordingChangeGet">GET /gotapi/mediaStreamRecording/onRecordingChange</a>
 
 ### 種別
 one-shot
@@ -326,16 +326,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">media</td><td>object</td><td>Yes</td><td><b>レコーディング情報</b><br>レコーディング情報</td></tr>
-        <tr><td></td><td colspan="1">status</td><td>string</td><td>Yes</td><td><b>レコーディングの状態</b><br>レコーディングの状態を識別する文字列。</td></tr>
-        <tr><td></td><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイルパス</b><br>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。File APIで使用可能。</td></tr>
-        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MIME Type</b><br>録画・録音が開始されたメディアのMIME Type。このタイプで、動画、音声などを識別する。</td></tr>
-        <tr><td></td><td colspan="1">errorMessasge</td><td>string</td><td>No</td><td><b>エラーメッセージ</b><br>エラー、警告内容を伝える文字列。状態が error、warning の時のみ付加される。省略可能。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">レコーディング情報</td><td>media</td><td>object</td><td>Yes</td><td>レコーディング情報</td></tr>
+        <tr><td></td><td colspan="1">レコーディングの状態</td><td>status</td><td>string</td><td>Yes</td><td>レコーディングの状態を識別する文字列。</td></tr>
+        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。File APIで使用可能。</td></tr>
+        <tr><td></td><td colspan="1">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>録画・録音が開始されたメディアのMIME Type。このタイプで、動画、音声などを識別する。</td></tr>
+        <tr><td></td><td colspan="1">エラーメッセージ</td><td>errorMessasge</td><td>string</td><td>No</td><td>エラー、警告内容を伝える文字列。状態が error、warning の時のみ付加される。省略可能。</td></tr>
     </tbody>
 </table>
 
@@ -351,7 +351,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-onrecordingchange">PUT /gotapi/mediaStreamRecording/onRecordingChange</a>
+## <a name="mediaStreamRecordingOnRecordingChangePut">PUT /gotapi/mediaStreamRecording/onRecordingChange</a>
 
 ### 種別
 event
@@ -371,11 +371,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -389,16 +389,16 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td><b>アトリビュート名</b><br></td></tr>
-        <tr><td colspan="2">media</td><td>object</td><td>Yes</td><td><b>レコーディング情報</b><br>レコーディング情報</td></tr>
-        <tr><td></td><td colspan="1">status</td><td>string</td><td>Yes</td><td><b>レコーディングの状態</b><br>レコーディングの状態を識別する文字列。</td></tr>
-        <tr><td></td><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイルパス</b><br>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。File APIで使用可能。</td></tr>
-        <tr><td></td><td colspan="1">mimeType</td><td>string</td><td>Yes</td><td><b>MIME Type</b><br>録画・録音が開始されたメディアのMIME Type。このタイプで、動画、音声などを識別する。</td></tr>
-        <tr><td></td><td colspan="1">errorMessasge</td><td>string</td><td>No</td><td><b>エラーメッセージ</b><br>エラー、警告内容を伝える文字列。状態が error、warning の時のみ付加される。省略可能。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td><b>サービスID</b><br></td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td><b>インターフェース名</b><br></td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td><b>プロファイル名</b><br></td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">レコーディング情報</td><td>media</td><td>object</td><td>Yes</td><td>レコーディング情報</td></tr>
+        <tr><td></td><td colspan="1">レコーディングの状態</td><td>status</td><td>string</td><td>Yes</td><td>レコーディングの状態を識別する文字列。</td></tr>
+        <tr><td></td><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>ファイルが存在するパス。ルートはデバイスプラグインごとに違う。File APIで使用可能。</td></tr>
+        <tr><td></td><td colspan="1">MIME Type</td><td>mimeType</td><td>string</td><td>Yes</td><td>録画・録音が開始されたメディアのMIME Type。このタイプで、動画、音声などを識別する。</td></tr>
+        <tr><td></td><td colspan="1">エラーメッセージ</td><td>errorMessasge</td><td>string</td><td>No</td><td>エラー、警告内容を伝える文字列。状態が error、warning の時のみ付加される。省略可能。</td></tr>
     </tbody>
 </table>
 
@@ -414,7 +414,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-mediastreamrecording-onrecordingchange">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a>
+## <a name="mediaStreamRecordingOnRecordingChangeDelete">DELETE /gotapi/mediaStreamRecording/onRecordingChange</a>
 
 ### 種別
 event
@@ -433,11 +433,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -448,7 +448,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediastreamrecording-options">GET /gotapi/mediaStreamRecording/options</a>
+## <a name="mediaStreamRecordingOptionsGet">GET /gotapi/mediaStreamRecording/options</a>
 
 ### 種別
 one-shot
@@ -468,18 +468,18 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">previewSizes</td><td>array(object)</td><td>No</td><td><b>プレビュー時の解像度の一覧</b><br>プレビューで利用可能な解像度の一覧。録音の場合、またはプレビューを 提供しない場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td></tr>
-        <tr><td></td><td colspan="1">width</td><td>integer</td><td>Yes</td><td><b>横幅</b><br>画像の横幅。単位はピクセル。</td></tr>
-        <tr><td></td><td colspan="1">height</td><td>integer</td><td>Yes</td><td><b>縦幅</b><br>画像の縦幅。単位はピクセル。</td></tr>
-        <tr><td colspan="2">imageSizes</td><td>array(object)</td><td>No</td><td><b>撮影時の解像度の一覧</b><br>レコーダーのサポートする画像の解像度の一覧。録音の場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td></tr>
-        <tr><td></td><td colspan="1">width</td><td>integer</td><td>Yes</td><td><b>横幅</b><br>画像の横幅。単位はピクセル。</td></tr>
-        <tr><td></td><td colspan="1">height</td><td>integer</td><td>Yes</td><td><b>縦幅</b><br>画像の縦幅。単位はピクセル。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="2">mimeType</td><td>array(string)</td><td>Yes</td><td><b>MIME Type</b><br>録画・録音する際のエンコードするタイプの一覧</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">MIME Type</td><td>mimeType</td><td>array(string)</td><td>Yes</td><td>録画・録音する際のエンコードするタイプの一覧</td></tr>
+        <tr><td colspan="2">撮影時の解像度の一覧</td><td>imageSizes</td><td>array(object)</td><td>No</td><td>レコーダーのサポートする画像の解像度の一覧。録音の場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td></tr>
+        <tr><td></td><td colspan="1">横幅</td><td>width</td><td>integer</td><td>Yes</td><td>画像の横幅。単位はピクセル。</td></tr>
+        <tr><td></td><td colspan="1">縦幅</td><td>height</td><td>integer</td><td>Yes</td><td>画像の縦幅。単位はピクセル。</td></tr>
+        <tr><td colspan="2">プレビュー時の解像度の一覧</td><td>previewSizes</td><td>array(object)</td><td>No</td><td>プレビューで利用可能な解像度の一覧。録音の場合、またはプレビューを 提供しない場合は省略可。プラグイン側でリサイズすることでサポートするサイズも含めてよい。</td></tr>
+        <tr><td></td><td colspan="1">横幅</td><td>width</td><td>integer</td><td>Yes</td><td>画像の横幅。単位はピクセル。</td></tr>
+        <tr><td></td><td colspan="1">縦幅</td><td>height</td><td>integer</td><td>Yes</td><td>画像の縦幅。単位はピクセル。</td></tr>
     </tbody>
 </table>
 
@@ -583,7 +583,7 @@ one-shot
   "mimeType" : [ "image/png" ]
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-options">PUT /gotapi/mediaStreamRecording/options</a>
+## <a name="mediaStreamRecordingOptionsPut">PUT /gotapi/mediaStreamRecording/options</a>
 
 ### 種別
 one-shot
@@ -609,11 +609,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -624,7 +624,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-pause">PUT /gotapi/mediaStreamRecording/pause</a>
+## <a name="mediaStreamRecordingPausePut">PUT /gotapi/mediaStreamRecording/pause</a>
 
 ### 種別
 one-shot
@@ -644,11 +644,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -659,7 +659,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-mediastreamrecording-preview">GET /gotapi/mediaStreamRecording/preview</a>
+## <a name="mediaStreamRecordingPreviewGet">GET /gotapi/mediaStreamRecording/preview</a>
 
 ### 種別
 one-shot
@@ -681,12 +681,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">uri</td><td>string</td><td>Yes</td><td><b>プレビュー画像URI</b><br>プレビュー画像URI。形式はJPEGとする。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">プレビュー画像URI</td><td>uri</td><td>string</td><td>Yes</td><td>プレビュー画像URI。形式はJPEGとする。</td></tr>
     </tbody>
 </table>
 
@@ -698,7 +698,7 @@ one-shot
   "uri" : "Dummy Preview URI"
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-preview">PUT /gotapi/mediaStreamRecording/preview</a>
+## <a name="mediaStreamRecordingPreviewPut">PUT /gotapi/mediaStreamRecording/preview</a>
 
 ### 種別
 streaming
@@ -720,14 +720,14 @@ streaming
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">audio</td><td>object</td><td>No</td><td><b>音声配信情報</b><br>音声配信に関する情報。音声のみの配信をサポートしない場合は省略可。</td></tr>
-        <tr><td></td><td colspan="1">uri</td><td>string</td><td>Yes</td><td><b>音声配信URI</b><br>音声配信URI。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">uri</td><td>string</td><td>Yes</td><td><b>プレビュー配信URI</b><br>開始したプレビューの配信用URI。形式はMotionJPEGとする。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">プレビュー配信URI</td><td>uri</td><td>string</td><td>Yes</td><td>開始したプレビューの配信用URI。形式はMotionJPEGとする。</td></tr>
+        <tr><td colspan="2">音声配信情報</td><td>audio</td><td>object</td><td>No</td><td>音声配信に関する情報。音声のみの配信をサポートしない場合は省略可。</td></tr>
+        <tr><td></td><td colspan="1">音声配信URI</td><td>uri</td><td>string</td><td>Yes</td><td>音声配信URI。</td></tr>
     </tbody>
 </table>
 
@@ -739,7 +739,7 @@ streaming
   "uri" : "Dummy Preview URI"
 }</pre>
 
-## <a name="delete--gotapi-mediastreamrecording-preview">DELETE /gotapi/mediaStreamRecording/preview</a>
+## <a name="mediaStreamRecordingPreviewDelete">DELETE /gotapi/mediaStreamRecording/preview</a>
 
 ### 種別
 streaming
@@ -761,11 +761,11 @@ streaming
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -776,7 +776,7 @@ streaming
   "version" : "1.0.0"
 }</pre>
 
-## <a name="post--gotapi-mediastreamrecording-record">POST /gotapi/mediaStreamRecording/record</a>
+## <a name="mediaStreamRecordingRecordPost">POST /gotapi/mediaStreamRecording/record</a>
 
 ### 種別
 one-shot
@@ -799,13 +799,13 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイルパス</b><br>動画または音声へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">uri</td><td>string</td><td>Yes</td><td><b>URI</b><br>動画または音声のURI。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">URI</td><td>uri</td><td>string</td><td>Yes</td><td>動画または音声のURI。</td></tr>
+        <tr><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>動画または音声へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
     </tbody>
 </table>
 
@@ -818,7 +818,7 @@ MediaStreamRecording Stopされない場合は各デバイスが撮影できる�
   "path" : "Dummy Path"
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-resume">PUT /gotapi/mediaStreamRecording/resume</a>
+## <a name="mediaStreamRecordingResumePut">PUT /gotapi/mediaStreamRecording/resume</a>
 
 ### 種別
 one-shot
@@ -838,11 +838,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -853,7 +853,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-stop">PUT /gotapi/mediaStreamRecording/stop</a>
+## <a name="mediaStreamRecordingStopPut">PUT /gotapi/mediaStreamRecording/stop</a>
 
 ### 種別
 one-shot
@@ -873,11 +873,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -888,7 +888,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="post--gotapi-mediastreamrecording-takephoto">POST /gotapi/mediaStreamRecording/takePhoto</a>
+## <a name="mediaStreamRecordingTakePhotoPost">POST /gotapi/mediaStreamRecording/takePhoto</a>
 
 ### 種別
 one-shot
@@ -908,13 +908,13 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">path</td><td>string</td><td>Yes</td><td><b>ファイルパス</b><br>撮影された写真へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">uri</td><td>string</td><td>Yes</td><td><b>URI</b><br>撮影された写真のURI。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">URI</td><td>uri</td><td>string</td><td>Yes</td><td>撮影された写真のURI。</td></tr>
+        <tr><td colspan="1">ファイルパス</td><td>path</td><td>string</td><td>Yes</td><td>撮影された写真へのファイルパス。ルートはデバイスプラグインごとに異なる。File APIのパラメータとして使用可能。</td></tr>
     </tbody>
 </table>
 
@@ -927,7 +927,7 @@ one-shot
   "path" : "Dummy Path"
 }</pre>
 
-## <a name="put--gotapi-mediastreamrecording-unmutetrack">PUT /gotapi/mediaStreamRecording/unmuteTrack</a>
+## <a name="mediaStreamRecordingUnmuteTrackPut">PUT /gotapi/mediaStreamRecording/unmuteTrack</a>
 
 ### 種別
 one-shot
@@ -949,11 +949,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

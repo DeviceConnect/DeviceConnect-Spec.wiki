@@ -5,18 +5,18 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#put--gotapi-filedescriptor-close">PUT /gotapi/fileDescriptor/close</a></td><td>スマートデバイスのファイルを閉じるように要求する。</td></tr>
-        <tr><td><a href="#get--gotapi-filedescriptor-onwatchfile">GET /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-filedescriptor-onwatchfile">PUT /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録する。</td></tr>
-        <tr><td><a href="#delete--gotapi-filedescriptor-onwatchfile">DELETE /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録解除する。</td></tr>
-        <tr><td><a href="#get--gotapi-filedescriptor-open">GET /gotapi/fileDescriptor/open</a></td><td>スマートデバイスのファイルを開くように要求する。</td></tr>
-        <tr><td><a href="#get--gotapi-filedescriptor-read">GET /gotapi/fileDescriptor/read</a></td><td>スマートデバイスのファイルを指定したサイズ分取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-filedescriptor-write">PUT /gotapi/fileDescriptor/write</a></td><td>スマートデバイスのファイルへの書き込みを要求する。</td></tr>
+        <tr><td><a href="#fileDescriptorClosePut">PUT /gotapi/fileDescriptor/close</a></td><td>スマートデバイスのファイルを閉じるように要求する。</td></tr>
+        <tr><td><a href="#fileDescriptorOnWatchFileGet">GET /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを取得する。</td></tr>
+        <tr><td><a href="#fileDescriptorOnWatchFilePut">PUT /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録する。</td></tr>
+        <tr><td><a href="#fileDescriptorOnWatchFileDelete">DELETE /gotapi/fileDescriptor/onWatchFile</a></td><td>スマートデバイスのファイルの更新時間が変化したことを通知するイベントを登録解除する。</td></tr>
+        <tr><td><a href="#fileDescriptorOpenGet">GET /gotapi/fileDescriptor/open</a></td><td>スマートデバイスのファイルを開くように要求する。</td></tr>
+        <tr><td><a href="#fileDescriptorReadGet">GET /gotapi/fileDescriptor/read</a></td><td>スマートデバイスのファイルを指定したサイズ分取得する。</td></tr>
+        <tr><td><a href="#fileDescriptorWritePut">PUT /gotapi/fileDescriptor/write</a></td><td>スマートデバイスのファイルへの書き込みを要求する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="put--gotapi-filedescriptor-close">PUT /gotapi/fileDescriptor/close</a>
+## <a name="fileDescriptorClosePut">PUT /gotapi/fileDescriptor/close</a>
 
 ### 種別
 one-shot
@@ -36,11 +36,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -51,7 +51,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-filedescriptor-onwatchfile">GET /gotapi/fileDescriptor/onWatchFile</a>
+## <a name="fileDescriptorOnWatchFileGet">GET /gotapi/fileDescriptor/onWatchFile</a>
 
 ### 種別
 one-shot
@@ -72,11 +72,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -92,7 +92,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-filedescriptor-onwatchfile">PUT /gotapi/fileDescriptor/onWatchFile</a>
+## <a name="fileDescriptorOnWatchFilePut">PUT /gotapi/fileDescriptor/onWatchFile</a>
 
 ### 種別
 event
@@ -114,11 +114,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -132,11 +132,11 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="1">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="1">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="1">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="1">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="1">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
     </tbody>
 </table>
 
@@ -152,7 +152,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-filedescriptor-onwatchfile">DELETE /gotapi/fileDescriptor/onWatchFile</a>
+## <a name="fileDescriptorOnWatchFileDelete">DELETE /gotapi/fileDescriptor/onWatchFile</a>
 
 ### 種別
 event
@@ -173,11 +173,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -188,7 +188,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-filedescriptor-open">GET /gotapi/fileDescriptor/open</a>
+## <a name="fileDescriptorOpenGet">GET /gotapi/fileDescriptor/open</a>
 
 ### 種別
 one-shot
@@ -211,11 +211,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -226,7 +226,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-filedescriptor-read">GET /gotapi/fileDescriptor/read</a>
+## <a name="fileDescriptorReadGet">GET /gotapi/fileDescriptor/read</a>
 
 ### 種別
 one-shot
@@ -250,13 +250,13 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">size</td><td>integer</td><td>Yes</td><td><b>データサイズ</b><br>読み込んだデータのサイズ</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">fileData</td><td>string</td><td>Yes</td><td><b>データ</b><br>読み込んだデータをdata URI schemeの形式で設定する</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">データサイズ</td><td>size</td><td>integer</td><td>Yes</td><td>読み込んだデータのサイズ</td></tr>
+        <tr><td colspan="1">データ</td><td>fileData</td><td>string</td><td>Yes</td><td>読み込んだデータをdata URI schemeの形式で設定する</td></tr>
     </tbody>
 </table>
 
@@ -269,7 +269,7 @@ one-shot
   "fileData" : "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAUAAAAFCAYAAACNbyblAAAAHElEQVQI12P4//8/w38GIAXDIBKE0DHxgljNBAAO9TXL0Y4OHwAAAABJRU5ErkJggg=="
 }</pre>
 
-## <a name="put--gotapi-filedescriptor-write">PUT /gotapi/fileDescriptor/write</a>
+## <a name="fileDescriptorWritePut">PUT /gotapi/fileDescriptor/write</a>
 
 ### 種別
 one-shot
@@ -292,11 +292,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

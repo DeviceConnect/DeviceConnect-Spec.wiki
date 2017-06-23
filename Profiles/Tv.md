@@ -5,21 +5,21 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-tv">GET /gotapi/tv</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-tv">PUT /gotapi/tv</a></td><td>スマートデバイスの電源をオンにする。</td></tr>
-        <tr><td><a href="#delete--gotapi-tv">DELETE /gotapi/tv</a></td><td>スマートデバイスの電源をオフにする。</td></tr>
-        <tr><td><a href="#put--gotapi-tv-broadcastwave">PUT /gotapi/tv/broadcastWave</a></td><td>スマートデバイスの選択放送波を変更する。</td></tr>
-        <tr><td><a href="#put--gotapi-tv-channel">PUT /gotapi/tv/channel</a></td><td>スマートデバイスのチャンネルを変更する。</td></tr>
-        <tr><td><a href="#get--gotapi-tv-enlproperty">GET /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。</td></tr>
-        <tr><td><a href="#put--gotapi-tv-enlproperty">PUT /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。</td></tr>
-        <tr><td><a href="#put--gotapi-tv-mute">PUT /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオンにする。</td></tr>
-        <tr><td><a href="#delete--gotapi-tv-mute">DELETE /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオフにする。</td></tr>
-        <tr><td><a href="#put--gotapi-tv-volume">PUT /gotapi/tv/volume</a></td><td>スマートデバイスの音量を変更する。</td></tr>
+        <tr><td><a href="#tvGet">GET /gotapi/tv</a></td><td>スマートデバイスの電源状態を取得する。</td></tr>
+        <tr><td><a href="#tvPut">PUT /gotapi/tv</a></td><td>スマートデバイスの電源をオンにする。</td></tr>
+        <tr><td><a href="#tvDelete">DELETE /gotapi/tv</a></td><td>スマートデバイスの電源をオフにする。</td></tr>
+        <tr><td><a href="#tvBroadcastWavePut">PUT /gotapi/tv/broadcastWave</a></td><td>スマートデバイスの選択放送波を変更する。</td></tr>
+        <tr><td><a href="#tvChannelPut">PUT /gotapi/tv/channel</a></td><td>スマートデバイスのチャンネルを変更する。</td></tr>
+        <tr><td><a href="#tvEnlPropertyGet">GET /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティの設定内容を取得する（必須プロパティのみ）。</td></tr>
+        <tr><td><a href="#tvEnlPropertyPut">PUT /gotapi/tv/enlProperty</a></td><td>スマートデバイスがサポートしているECHONET Lite 機器オブジェクトプロパティに設定を行う（必須プロパティのみ）。</td></tr>
+        <tr><td><a href="#tvMutePut">PUT /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオンにする。</td></tr>
+        <tr><td><a href="#tvMuteDelete">DELETE /gotapi/tv/mute</a></td><td>スマートデバイスのミュートをオフにする。</td></tr>
+        <tr><td><a href="#tvVolumePut">PUT /gotapi/tv/volume</a></td><td>スマートデバイスの音量を変更する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-tv">GET /gotapi/tv</a>
+## <a name="tvGet">GET /gotapi/tv</a>
 
 ### 種別
 one-shot
@@ -38,12 +38,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">powerstatus</td><td>string</td><td>Yes</td><td><b>電源状態</b><br>ON:電源オン<br>OFF:電源オフ<br>UNKNOWN:不明</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">電源状態</td><td>powerstatus</td><td>string</td><td>Yes</td><td>ON:電源オン<br>OFF:電源オフ<br>UNKNOWN:不明</td></tr>
     </tbody>
 </table>
 
@@ -54,7 +54,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-tv">PUT /gotapi/tv</a>
+## <a name="tvPut">PUT /gotapi/tv</a>
 
 ### 種別
 one-shot
@@ -73,11 +73,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -88,7 +88,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-tv">DELETE /gotapi/tv</a>
+## <a name="tvDelete">DELETE /gotapi/tv</a>
 
 ### 種別
 one-shot
@@ -107,11 +107,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -122,7 +122,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-tv-broadcastwave">PUT /gotapi/tv/broadcastWave</a>
+## <a name="tvBroadcastWavePut">PUT /gotapi/tv/broadcastWave</a>
 
 ### 種別
 one-shot
@@ -142,11 +142,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -157,7 +157,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-tv-channel">PUT /gotapi/tv/channel</a>
+## <a name="tvChannelPut">PUT /gotapi/tv/channel</a>
 
 ### 種別
 one-shot
@@ -178,11 +178,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -193,7 +193,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-tv-enlproperty">GET /gotapi/tv/enlProperty</a>
+## <a name="tvEnlPropertyGet">GET /gotapi/tv/enlProperty</a>
 
 ### 種別
 one-shot
@@ -215,14 +215,14 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">properties</td><td>array(object)</td><td>Yes</td><td><b>EPCのリスト</b><br>指定されたEPCの配列。</td></tr>
-        <tr><td></td><td colspan="1">epc</td><td>string</td><td>Yes</td><td><b>ECHONET Property Code</b><br>ECHONET Property Code</td></tr>
-        <tr><td></td><td colspan="1">value</td><td>string</td><td>Yes</td><td><b>ECHONET Property Codeの設定値。</b><br>ECHONET Property Codeの設定値。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">EPCのリスト</td><td>properties</td><td>array(object)</td><td>Yes</td><td>指定されたEPCの配列。</td></tr>
+        <tr><td></td><td colspan="1">EPC</td><td>epc</td><td>string</td><td>Yes</td><td>ECHONET Property Code</td></tr>
+        <tr><td></td><td colspan="1">設定値</td><td>value</td><td>string</td><td>Yes</td><td>ECHONET Property Codeの設定値。</td></tr>
     </tbody>
 </table>
 
@@ -240,7 +240,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="put--gotapi-tv-enlproperty">PUT /gotapi/tv/enlProperty</a>
+## <a name="tvEnlPropertyPut">PUT /gotapi/tv/enlProperty</a>
 
 ### 種別
 one-shot
@@ -263,11 +263,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -280,7 +280,7 @@ one-shot
   "value" : "49"
 }</pre>
 
-## <a name="put--gotapi-tv-mute">PUT /gotapi/tv/mute</a>
+## <a name="tvMutePut">PUT /gotapi/tv/mute</a>
 
 ### 種別
 one-shot
@@ -299,11 +299,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -314,7 +314,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-tv-mute">DELETE /gotapi/tv/mute</a>
+## <a name="tvMuteDelete">DELETE /gotapi/tv/mute</a>
 
 ### 種別
 one-shot
@@ -333,11 +333,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -348,7 +348,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-tv-volume">PUT /gotapi/tv/volume</a>
+## <a name="tvVolumePut">PUT /gotapi/tv/volume</a>
 
 ### 種別
 one-shot
@@ -368,11 +368,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

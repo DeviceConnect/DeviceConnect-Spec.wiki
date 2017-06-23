@@ -5,14 +5,14 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#post--gotapi-drivecontroller-move">POST /gotapi/driveController/move</a></td><td>スマートデバイスを指定された方向に移動開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-drivecontroller-move">DELETE /gotapi/driveController/move</a></td><td>スマートデバイスに移動停止リクエストを送る。</td></tr>
-        <tr><td><a href="#put--gotapi-drivecontroller-rotate">PUT /gotapi/driveController/rotate</a></td><td>スマートデバイスを指定された向きに回転を行う。</td></tr>
+        <tr><td><a href="#driveControllerMovePost">POST /gotapi/driveController/move</a></td><td>スマートデバイスを指定された方向に移動開始する。</td></tr>
+        <tr><td><a href="#driveControllerRotatePut">PUT /gotapi/driveController/rotate</a></td><td>スマートデバイスを指定された向きに回転を行う。</td></tr>
+        <tr><td><a href="#driveControllerStopDelete">DELETE /gotapi/driveController/stop</a></td><td>スマートデバイスに移動停止リクエストを送る。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="post--gotapi-drivecontroller-move">POST /gotapi/driveController/move</a>
+## <a name="driveControllerMovePost">POST /gotapi/driveController/move</a>
 
 ### 種別
 one-shot
@@ -33,11 +33,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -48,41 +48,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-drivecontroller-move">DELETE /gotapi/driveController/move</a>
-
-### 種別
-one-shot
-
-### 概要
-スマートデバイスに移動停止リクエストを送る。
-
-### リクエスト
-<table>
-    <tbody>
-        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
-    </tbody>
-</table>
-
-### レスポンス
-<table>
-    <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-    </tbody>
-</table>
-
-### レスポンスサンプル
-<pre>{
-  "result" : 0,
-  "product" : "Example System",
-  "version" : "1.0.0"
-}</pre>
-
-## <a name="put--gotapi-drivecontroller-rotate">PUT /gotapi/driveController/rotate</a>
+## <a name="driveControllerRotatePut">PUT /gotapi/driveController/rotate</a>
 
 ### 種別
 one-shot
@@ -102,11 +68,45 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+    </tbody>
+</table>
+
+### レスポンスサンプル
+<pre>{
+  "result" : 0,
+  "product" : "Example System",
+  "version" : "1.0.0"
+}</pre>
+
+## <a name="driveControllerStopDelete">DELETE /gotapi/driveController/stop</a>
+
+### 種別
+one-shot
+
+### 概要
+スマートデバイスに移動停止リクエストを送る。
+
+### リクエスト
+<table>
+    <tbody>
+        <tr><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td>serviceId</td><td>string</td><td>Yes</td><td>サービスID。取得対象スマートデバイス</td></tr>
+    </tbody>
+</table>
+
+### レスポンス
+<table>
+    <tbody>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

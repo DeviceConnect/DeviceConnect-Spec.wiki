@@ -5,25 +5,25 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-videochat-address">GET /gotapi/videoChat/address</a></td><td>接続先のアドレス一覧を取得する。</td></tr>
-        <tr><td><a href="#post--gotapi-videochat-call">POST /gotapi/videoChat/call</a></td><td>VideoChatの接続を行う。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-call">DELETE /gotapi/videoChat/call</a></td><td>接続中の VideoChat の切断を行う。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-oncall">GET /gotapi/videoChat/onCall</a></td><td>通話開始イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-oncall">PUT /gotapi/videoChat/onCall</a></td><td>通話開始イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-oncall">DELETE /gotapi/videoChat/onCall</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-onhangup">GET /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-onhangup">PUT /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-onhangup">DELETE /gotapi/videoChat/onHangup</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-onincoming">GET /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-onincoming">PUT /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントの受信を開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-videochat-onincoming">DELETE /gotapi/videoChat/onIncoming</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-videochat-profile">GET /gotapi/videoChat/profile</a></td><td>プロフィール情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-videochat-profile">PUT /gotapi/videoChat/profile</a></td><td>プロフィールを更新する。</td></tr>
+        <tr><td><a href="#videoChatAddressGet">GET /gotapi/videoChat/address</a></td><td>接続先のアドレス一覧を取得する。</td></tr>
+        <tr><td><a href="#videoChatCallPost">POST /gotapi/videoChat/call</a></td><td>VideoChatの接続を行う。</td></tr>
+        <tr><td><a href="#videoChatCallDelete">DELETE /gotapi/videoChat/call</a></td><td>接続中の VideoChat の切断を行う。</td></tr>
+        <tr><td><a href="#videoChatOnCallGet">GET /gotapi/videoChat/onCall</a></td><td>通話開始イベントを取得する。</td></tr>
+        <tr><td><a href="#videoChatOnCallPut">PUT /gotapi/videoChat/onCall</a></td><td>通話開始イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#videoChatOnCallDelete">DELETE /gotapi/videoChat/onCall</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#videoChatOnHangupGet">GET /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントを取得する。</td></tr>
+        <tr><td><a href="#videoChatOnHangupPut">PUT /gotapi/videoChat/onHangup</a></td><td>VideoChatの切断イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#videoChatOnHangupDelete">DELETE /gotapi/videoChat/onHangup</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#videoChatOnIncomingGet">GET /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントを取得する。</td></tr>
+        <tr><td><a href="#videoChatOnIncomingPut">PUT /gotapi/videoChat/onIncoming</a></td><td>他デバイスからの着信イベントの受信を開始する。</td></tr>
+        <tr><td><a href="#videoChatOnIncomingDelete">DELETE /gotapi/videoChat/onIncoming</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#videoChatProfileGet">GET /gotapi/videoChat/profile</a></td><td>プロフィール情報を取得する。</td></tr>
+        <tr><td><a href="#videoChatProfilePut">PUT /gotapi/videoChat/profile</a></td><td>プロフィールを更新する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-videochat-address">GET /gotapi/videoChat/address</a>
+## <a name="videoChatAddressGet">GET /gotapi/videoChat/address</a>
 
 ### 種別
 one-shot
@@ -44,15 +44,15 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">addresses</td><td>array(object)</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td>デバイス名</td></tr>
-        <tr><td></td><td colspan="1">addressId</td><td>string</td><td>Yes</td><td>接続先のアドレス</td></tr>
-        <tr><td></td><td colspan="1">status</td><td>string</td><td>Yes</td><td>デバイスの状態<br><ul><li>idle: 待機状態</li><li>calling: 発信状態</li><li>talking: 通話中</li></ul></td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">アドレス一覧</td><td>addresses</td><td>array(object)</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>接続先のデバイス名。</td></tr>
+        <tr><td></td><td colspan="1">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>接続先のアドレスID。</td></tr>
+        <tr><td></td><td colspan="1">状態</td><td>status</td><td>string</td><td>Yes</td><td>デバイスの状態<br><ul><li>idle: 待機状態</li><li>calling: 発信状態</li><li>talking: 通話中</li></ul></td></tr>
     </tbody>
 </table>
 
@@ -76,7 +76,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="post--gotapi-videochat-call">POST /gotapi/videoChat/call</a>
+## <a name="videoChatCallPost">POST /gotapi/videoChat/call</a>
 
 ### 種別
 one-shot
@@ -103,11 +103,11 @@ VideoChatの接続を行う。
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -118,7 +118,7 @@ VideoChatの接続を行う。
   "result" : 0
 }</pre>
 
-## <a name="delete--gotapi-videochat-call">DELETE /gotapi/videoChat/call</a>
+## <a name="videoChatCallDelete">DELETE /gotapi/videoChat/call</a>
 
 ### 種別
 one-shot
@@ -139,11 +139,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -154,7 +154,7 @@ one-shot
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-oncall">GET /gotapi/videoChat/onCall</a>
+## <a name="videoChatOnCallGet">GET /gotapi/videoChat/onCall</a>
 
 ### 種別
 one-shot
@@ -176,42 +176,42 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="4">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="4">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="4">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="4">oncall</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="3">name</td><td>string</td><td>Yes</td><td>発信元のデバイスの名前。</td></tr>
-        <tr><td></td><td colspan="3">addressId</td><td>string</td><td>Yes</td><td>発信元のデバイスのアドレス。</td></tr>
-        <tr><td></td><td colspan="3">remote</td><td>object</td><td>No</td><td>相手局リソース情報</td></tr>
-        <tr><td></td><td></td><td colspan="2">video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
-        <tr><td></td><td></td><td colspan="2">audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
-        <tr><td></td><td colspan="3">local</td><td>object</td><td>No</td><td>自局リソース情報</td></tr>
-        <tr><td></td><td></td><td colspan="2">video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
-        <tr><td></td><td></td><td colspan="2">audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
-        <tr><td colspan="4">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="4">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="4">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="4">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="4">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="4">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="4">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="4">発信元情報</td><td>oncall</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="3">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>発信元のデバイス名。</td></tr>
+        <tr><td></td><td colspan="3">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>発信元のアドレスID。</td></tr>
+        <tr><td></td><td colspan="3">相手局リソース情報</td><td>remote</td><td>object</td><td>No</td><td>相手局リソース情報</td></tr>
+        <tr><td></td><td></td><td colspan="2">映像関連情報</td><td>video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">映像リソースURI</td><td>uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">フレームレート</td><td>frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">幅</td><td>width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">高さ</td><td>height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
+        <tr><td></td><td></td><td colspan="2">音声関連情報</td><td>audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">音声リソースURI</td><td>uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルレート</td><td>sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">チャンネル数</td><td>channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルサイズ</td><td>sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">ブロックサイズ</td><td>blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
+        <tr><td></td><td colspan="3">自局リソース情報</td><td>local</td><td>object</td><td>No</td><td>自局リソース情報</td></tr>
+        <tr><td></td><td></td><td colspan="2">映像関連情報</td><td>video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">映像リソースURI</td><td>uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">フレームレート</td><td>frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">幅</td><td>width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">高さ</td><td>height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
+        <tr><td></td><td></td><td colspan="2">音声関連情報</td><td>audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">音声リソースURI</td><td>uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルレート</td><td>sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">チャンネル数</td><td>channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルサイズ</td><td>sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">ブロックサイズ</td><td>blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
     </tbody>
 </table>
 
@@ -226,7 +226,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="put--gotapi-videochat-oncall">PUT /gotapi/videoChat/onCall</a>
+## <a name="videoChatOnCallPut">PUT /gotapi/videoChat/onCall</a>
 
 ### 種別
 event
@@ -247,11 +247,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -265,42 +265,42 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="4">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="4">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="4">oncall</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="3">name</td><td>string</td><td>Yes</td><td>発信元のデバイスの名前。</td></tr>
-        <tr><td></td><td colspan="3">addressId</td><td>string</td><td>Yes</td><td>発信元のデバイスのアドレス。</td></tr>
-        <tr><td></td><td colspan="3">remote</td><td>object</td><td>No</td><td>相手局リソース情報</td></tr>
-        <tr><td></td><td></td><td colspan="2">video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
-        <tr><td></td><td></td><td colspan="2">audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
-        <tr><td></td><td colspan="3">local</td><td>object</td><td>No</td><td>自局リソース情報</td></tr>
-        <tr><td></td><td></td><td colspan="2">video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
-        <tr><td></td><td></td><td colspan="2">audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
-        <tr><td></td><td></td><td></td><td colspan="1">blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
-        <tr><td colspan="4">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="4">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="4">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="4">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="4">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="4">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="4">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="4">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="4">発信元情報</td><td>oncall</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="3">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>発信元のデバイス名。</td></tr>
+        <tr><td></td><td colspan="3">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>発信元のアドレスID。</td></tr>
+        <tr><td></td><td colspan="3">相手局リソース情報</td><td>remote</td><td>object</td><td>No</td><td>相手局リソース情報</td></tr>
+        <tr><td></td><td></td><td colspan="2">映像関連情報</td><td>video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">映像リソースURI</td><td>uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">フレームレート</td><td>frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">幅</td><td>width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">高さ</td><td>height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
+        <tr><td></td><td></td><td colspan="2">音声関連情報</td><td>audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">音声リソースURI</td><td>uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルレート</td><td>sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">チャンネル数</td><td>channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルサイズ</td><td>sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">ブロックサイズ</td><td>blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
+        <tr><td></td><td colspan="3">自局リソース情報</td><td>local</td><td>object</td><td>No</td><td>自局リソース情報</td></tr>
+        <tr><td></td><td></td><td colspan="2">映像関連情報</td><td>video</td><td>object</td><td>No</td><td>映像関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">映像リソースURI</td><td>uri</td><td>string</td><td>No</td><td>映像のリソースURI。省略された場合は映像無し。但し、videoとaudioの両方が省略されることは無い</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>映像リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">フレームレート</td><td>frameRate</td><td>float</td><td>No</td><td>映像リソースのフレームレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">幅</td><td>width</td><td>integer</td><td>No</td><td>通知時点での幅（可変）</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">高さ</td><td>height</td><td>integer</td><td>No</td><td>通知時点での高さ（可変）</td></tr>
+        <tr><td></td><td></td><td colspan="2">音声関連情報</td><td>audio</td><td>object</td><td>No</td><td>音声関連情報</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">音声リソースURI</td><td>uri</td><td>string</td><td>No</td><td>音声のリソースURI。省略された場合は音声無し。但し、videoとaudioの両方が省略されることは無い。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">MIMEタイプ</td><td>mimeType</td><td>string</td><td>No</td><td>音声リソースのMIMEタイプ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルレート</td><td>sampleRate</td><td>integer</td><td>No</td><td>音声リソースのサンプルレート。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">チャンネル数</td><td>channels</td><td>integer</td><td>No</td><td>音声リソースのチャンネル数。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">サンプルサイズ</td><td>sampleSize</td><td>integer</td><td>No</td><td>音声リソースのサンプルサイズ。</td></tr>
+        <tr><td></td><td></td><td></td><td colspan="1">ブロックサイズ</td><td>blockSize</td><td>integer</td><td>No</td><td>音声リソースのブロックサイズ。</td></tr>
     </tbody>
 </table>
 
@@ -315,7 +315,7 @@ event
   } ]
 }</pre>
 
-## <a name="delete--gotapi-videochat-oncall">DELETE /gotapi/videoChat/onCall</a>
+## <a name="videoChatOnCallDelete">DELETE /gotapi/videoChat/onCall</a>
 
 ### 種別
 event
@@ -334,11 +334,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -349,7 +349,7 @@ event
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-onhangup">GET /gotapi/videoChat/onHangup</a>
+## <a name="videoChatOnHangupGet">GET /gotapi/videoChat/onHangup</a>
 
 ### 種別
 one-shot
@@ -369,13 +369,13 @@ VideoChatの切断イベントを取得する。
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="2">hangup</td><td>object</td><td>Yes</td><td>発信元デバイスの情報を格納したオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">addressId</td><td>string</td><td>Yes</td><td>発信元のデバイスのアドレス。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">接続先情報</td><td>hangup</td><td>object</td><td>Yes</td><td>接続先のデバイスの情報を格納したオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">アドレス</td><td>addressId</td><td>string</td><td>Yes</td><td>接続先のアドレスID。</td></tr>
     </tbody>
 </table>
 
@@ -389,7 +389,7 @@ VideoChatの切断イベントを取得する。
   }
 }</pre>
 
-## <a name="put--gotapi-videochat-onhangup">PUT /gotapi/videoChat/onHangup</a>
+## <a name="videoChatOnHangupPut">PUT /gotapi/videoChat/onHangup</a>
 
 ### 種別
 event
@@ -410,11 +410,11 @@ VideoChatの切断イベントの受信を開始する。
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -428,13 +428,13 @@ VideoChatの切断イベントの受信を開始する。
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
-        <tr><td colspan="2">hangup</td><td>object</td><td>Yes</td><td>発信元デバイスの情報を格納したオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">addressId</td><td>string</td><td>Yes</td><td>発信元のデバイスのアドレス。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">接続先情報</td><td>hangup</td><td>object</td><td>Yes</td><td>接続先のデバイスの情報を格納したオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">アドレス</td><td>addressId</td><td>string</td><td>Yes</td><td>接続先のアドレスID。</td></tr>
     </tbody>
 </table>
 
@@ -448,7 +448,7 @@ VideoChatの切断イベントの受信を開始する。
   }
 }</pre>
 
-## <a name="delete--gotapi-videochat-onhangup">DELETE /gotapi/videoChat/onHangup</a>
+## <a name="videoChatOnHangupDelete">DELETE /gotapi/videoChat/onHangup</a>
 
 ### 種別
 event
@@ -467,11 +467,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -482,7 +482,7 @@ event
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-onincoming">GET /gotapi/videoChat/onIncoming</a>
+## <a name="videoChatOnIncomingGet">GET /gotapi/videoChat/onIncoming</a>
 
 ### 種別
 one-shot
@@ -504,14 +504,14 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">incoming</td><td>object</td><td>Yes</td><td>発信元デバイスの情報を格納したオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td>発信元デバイスの名前。</td></tr>
-        <tr><td></td><td colspan="1">addressId</td><td>string</td><td>Yes</td><td>発信元のデバイスのアドレス。</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">発信元情報</td><td>incoming</td><td>object</td><td>Yes</td><td>発信元デバイスの情報を格納したオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>発信元のデバイス名。</td></tr>
+        <tr><td></td><td colspan="1">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>発信元のアドレスID。</td></tr>
     </tbody>
 </table>
 
@@ -526,7 +526,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-videochat-onincoming">PUT /gotapi/videoChat/onIncoming</a>
+## <a name="videoChatOnIncomingPut">PUT /gotapi/videoChat/onIncoming</a>
 
 ### 種別
 event
@@ -546,11 +546,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -564,14 +564,14 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">incoming</td><td>object</td><td>Yes</td><td>発信元デバイスの情報を格納したオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td>発信元デバイスの名前。</td></tr>
-        <tr><td></td><td colspan="1">addressId</td><td>string</td><td>Yes</td><td>発信元のデバイスのアドレス。</td></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">発信元情報</td><td>incoming</td><td>object</td><td>Yes</td><td>発信元デバイスの情報を格納したオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">デバイス名</td><td>name</td><td>string</td><td>Yes</td><td>発信元のデバイス名。</td></tr>
+        <tr><td></td><td colspan="1">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>発信元のアドレスID。</td></tr>
     </tbody>
 </table>
 
@@ -586,7 +586,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-videochat-onincoming">DELETE /gotapi/videoChat/onIncoming</a>
+## <a name="videoChatOnIncomingDelete">DELETE /gotapi/videoChat/onIncoming</a>
 
 ### 種別
 event
@@ -605,11 +605,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -620,7 +620,7 @@ event
   "result" : 0
 }</pre>
 
-## <a name="get--gotapi-videochat-profile">GET /gotapi/videoChat/profile</a>
+## <a name="videoChatProfileGet">GET /gotapi/videoChat/profile</a>
 
 ### 種別
 one-shot
@@ -640,13 +640,13 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">name</td><td>string</td><td>Yes</td><td>デバイス自身の名前</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">addressId</td><td>string</td><td>Yes</td><td>デバイス自身の名前</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">名前</td><td>name</td><td>string</td><td>Yes</td><td>デバイス自身の名前。</td></tr>
+        <tr><td colspan="1">アドレスID</td><td>addressId</td><td>string</td><td>Yes</td><td>デバイス自身のアドレスID。</td></tr>
     </tbody>
 </table>
 
@@ -659,7 +659,7 @@ one-shot
   "addressId" : "xxxxx"
 }</pre>
 
-## <a name="put--gotapi-videochat-profile">PUT /gotapi/videoChat/profile</a>
+## <a name="videoChatProfilePut">PUT /gotapi/videoChat/profile</a>
 
 ### 種別
 one-shot
@@ -680,11 +680,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

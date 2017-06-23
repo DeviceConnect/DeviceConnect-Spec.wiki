@@ -5,20 +5,20 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-keyevent-ondown">GET /gotapi/keyevent/onDown</a></td><td>デバイスのキーが押されたときの情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-keyevent-ondown">PUT /gotapi/keyevent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-keyevent-ondown">DELETE /gotapi/keyevent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-keyevent-onkeychange">GET /gotapi/keyevent/onKeyChange</a></td><td>デバイスのキーが押された、離された時の情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-keyevent-onkeychange">PUT /gotapi/keyevent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-keyevent-onkeychange">DELETE /gotapi/keyevent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-keyevent-onup">GET /gotapi/keyevent/onUp</a></td><td>デバイスのキーが離されたときの情報を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-keyevent-onup">PUT /gotapi/keyevent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-keyevent-onup">DELETE /gotapi/keyevent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#keyEventOnDownGet">GET /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたときの情報を取得する。</td></tr>
+        <tr><td><a href="#keyEventOnDownPut">PUT /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#keyEventOnDownDelete">DELETE /gotapi/keyEvent/onDown</a></td><td>デバイスのキーが押されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#keyEventOnKeyChangeGet">GET /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、離された時の情報を取得する。</td></tr>
+        <tr><td><a href="#keyEventOnKeyChangePut">PUT /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#keyEventOnKeyChangeDelete">DELETE /gotapi/keyEvent/onKeyChange</a></td><td>デバイスのキーが押された、または離されたことを通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#keyEventOnUpGet">GET /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたときの情報を取得する。</td></tr>
+        <tr><td><a href="#keyEventOnUpPut">PUT /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#keyEventOnUpDelete">DELETE /gotapi/keyEvent/onUp</a></td><td>デバイスのキーが離されたことを通知するイベントを停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-keyevent-ondown">GET /gotapi/keyevent/onDown</a>
+## <a name="keyEventOnDownGet">GET /gotapi/keyEvent/onDown</a>
 
 ### 種別
 one-shot
@@ -39,14 +39,14 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">keyevent</td><td>object</td><td>Yes</td><td><b>KeyEvent</b><br>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td><b>離されたKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>離されたKeyのConfig</b><br></td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
 </table>
 
@@ -61,7 +61,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-keyevent-ondown">PUT /gotapi/keyevent/onDown</a>
+## <a name="keyEventOnDownPut">PUT /gotapi/keyEvent/onDown</a>
 
 ### 種別
 event
@@ -83,11 +83,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -101,14 +101,14 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">keyevent</td><td>object</td><td>Yes</td><td><b>KeyEvent</b><br>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td><b>離されたKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>離されたKeyのConfig</b><br></td></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">離されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
 </table>
 
@@ -123,7 +123,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-keyevent-ondown">DELETE /gotapi/keyevent/onDown</a>
+## <a name="keyEventOnDownDelete">DELETE /gotapi/keyEvent/onDown</a>
 
 ### 種別
 event
@@ -144,11 +144,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -159,7 +159,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-keyevent-onkeychange">GET /gotapi/keyevent/onKeyChange</a>
+## <a name="keyEventOnKeyChangeGet">GET /gotapi/keyEvent/onKeyChange</a>
 
 ### 種別
 one-shot
@@ -180,15 +180,15 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">keyevent</td><td>object</td><td>Yes</td><td><b>KeyEvent</b><br>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">state</td><td>string</td><td>Yes</td><td><b>押されたKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td><b>押された、もしくは離された時のKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>押された、もしくは離された時のKeyのConfig</b><br></td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのID</td><td>state</td><td>string</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
 </table>
 
@@ -204,7 +204,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-keyevent-onkeychange">PUT /gotapi/keyevent/onKeyChange</a>
+## <a name="keyEventOnKeyChangePut">PUT /gotapi/keyEvent/onKeyChange</a>
 
 ### 種別
 event
@@ -225,11 +225,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -243,15 +243,15 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">keyevent</td><td>object</td><td>Yes</td><td><b>KeyEvent</b><br>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">state</td><td>string</td><td>Yes</td><td><b>押されたKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td><b>押された、もしくは離された時のKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>押された、もしくは離された時のKeyのConfig</b><br></td></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのID</td><td>state</td><td>string</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押された、もしくは離された時のKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
 </table>
 
@@ -267,7 +267,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-keyevent-onkeychange">DELETE /gotapi/keyevent/onKeyChange</a>
+## <a name="keyEventOnKeyChangeDelete">DELETE /gotapi/keyEvent/onKeyChange</a>
 
 ### 種別
 event
@@ -288,11 +288,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -303,7 +303,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-keyevent-onup">GET /gotapi/keyevent/onUp</a>
+## <a name="keyEventOnUpGet">GET /gotapi/keyEvent/onUp</a>
 
 ### 種別
 one-shot
@@ -324,14 +324,14 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">keyevent</td><td>object</td><td>Yes</td><td><b>KeyEvent</b><br>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td><b>押されたKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>押されたKeyのConfig</b><br></td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
 </table>
 
@@ -346,7 +346,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-keyevent-onup">PUT /gotapi/keyevent/onUp</a>
+## <a name="keyEventOnUpPut">PUT /gotapi/keyEvent/onUp</a>
 
 ### 種別
 event
@@ -368,11 +368,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -386,14 +386,14 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">keyevent</td><td>object</td><td>Yes</td><td><b>KeyEvent</b><br>KeyEventのオブジェクト。</td></tr>
-        <tr><td></td><td colspan="1">id</td><td>integer</td><td>Yes</td><td><b>押されたKeyのID</b><br></td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>No</td><td><b>押されたKeyのConfig</b><br></td></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">KeyEvent</td><td>keyevent</td><td>object</td><td>Yes</td><td>KeyEventのオブジェクト。</td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのID</td><td>id</td><td>integer</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">押されたKeyのConfig</td><td>config</td><td>string</td><td>No</td><td></td></tr>
     </tbody>
 </table>
 
@@ -408,7 +408,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-keyevent-onup">DELETE /gotapi/keyevent/onUp</a>
+## <a name="keyEventOnUpDelete">DELETE /gotapi/keyEvent/onUp</a>
 
 ### 種別
 event
@@ -429,11 +429,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

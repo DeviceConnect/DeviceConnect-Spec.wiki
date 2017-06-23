@@ -5,37 +5,37 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-connection-ble">GET /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-ble">PUT /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-ble">DELETE /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を無効に設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-bluetooth">GET /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-bluetooth">PUT /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-bluetooth">DELETE /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を無効に設定する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-bluetooth-discoverable">PUT /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-bluetooth-discoverable">DELETE /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を無効に設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-nfc">GET /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-nfc">PUT /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-nfc">DELETE /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を無効に設定する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onblechange">GET /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onblechange">PUT /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onblechange">DELETE /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onbluetoothchange">GET /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onbluetoothchange">PUT /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onbluetoothchange">DELETE /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onnfcchange">GET /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onnfcchange">PUT /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onnfcchange">DELETE /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-onwifichange">GET /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-onwifichange">PUT /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-onwifichange">DELETE /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-connection-wifi">GET /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-connection-wifi">PUT /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を有効に設定する。</td></tr>
-        <tr><td><a href="#delete--gotapi-connection-wifi">DELETE /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionBleGet">GET /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionBlePut">PUT /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionBleDelete">DELETE /gotapi/connection/ble</a></td><td>スマートデバイスのBLE機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothGet">GET /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionBluetoothPut">PUT /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothDelete">DELETE /gotapi/connection/bluetooth</a></td><td>スマートデバイスのBluetooth機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothDiscoverablePut">PUT /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionBluetoothDiscoverableDelete">DELETE /gotapi/connection/bluetooth/discoverable</a></td><td>スマートデバイスのBluetooth検索可能状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionNfcGet">GET /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionNfcPut">PUT /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionNfcDelete">DELETE /gotapi/connection/nfc</a></td><td>スマートデバイスのNFC機能有効状態を無効に設定する。</td></tr>
+        <tr><td><a href="#connectionOnBleChangeGet">GET /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnBleChangePut">PUT /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnBleChangeDelete">DELETE /gotapi/connection/onBleChange</a></td><td>スマートデバイスのBLE機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionOnBluetoothChangeGet">GET /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnBluetoothChangePut">PUT /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnBluetoothChangeDelete">DELETE /gotapi/connection/onBluetoothChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionOnNfcChangeGet">GET /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnNfcChangePut">PUT /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnNfcChangeDelete">DELETE /gotapi/connection/onNfcChange</a></td><td>スマートデバイスのNFC機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionOnWifiChangeGet">GET /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを取得する。</td></tr>
+        <tr><td><a href="#connectionOnWifiChangePut">PUT /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを開始する。</td></tr>
+        <tr><td><a href="#connectionOnWifiChangeDelete">DELETE /gotapi/connection/onWifiChange</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)の変化を通知するイベントを停止する。</td></tr>
+        <tr><td><a href="#connectionWifiGet">GET /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態(ON/OFF)を取得する。</td></tr>
+        <tr><td><a href="#connectionWifiPut">PUT /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を有効に設定する。</td></tr>
+        <tr><td><a href="#connectionWifiDelete">DELETE /gotapi/connection/wifi</a></td><td>スマートデバイスのWIFI機能有効状態を無効に設定する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-connection-ble">GET /gotapi/connection/ble</a>
+## <a name="connectionBleGet">GET /gotapi/connection/ble</a>
 
 ### 種別
 one-shot
@@ -54,12 +54,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>BLE有効状態</b><br>BLE機能有効状態。<br>ON : true<br>OFF : false</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">BLE有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態。<br>ON : true<br>OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -71,7 +71,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-ble">PUT /gotapi/connection/ble</a>
+## <a name="connectionBlePut">PUT /gotapi/connection/ble</a>
 
 ### 種別
 one-shot
@@ -90,11 +90,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -105,7 +105,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-ble">DELETE /gotapi/connection/ble</a>
+## <a name="connectionBleDelete">DELETE /gotapi/connection/ble</a>
 
 ### 種別
 one-shot
@@ -124,11 +124,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -139,7 +139,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-bluetooth">GET /gotapi/connection/bluetooth</a>
+## <a name="connectionBluetoothGet">GET /gotapi/connection/bluetooth</a>
 
 ### 種別
 one-shot
@@ -158,12 +158,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>Bluetooth機能有効状態</b><br>Bluetooth機能有効状態。<br>ON : true<br>OFF : false</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態。<br>ON : true<br>OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -175,7 +175,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-bluetooth">PUT /gotapi/connection/bluetooth</a>
+## <a name="connectionBluetoothPut">PUT /gotapi/connection/bluetooth</a>
 
 ### 種別
 one-shot
@@ -194,11 +194,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -209,7 +209,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-bluetooth">DELETE /gotapi/connection/bluetooth</a>
+## <a name="connectionBluetoothDelete">DELETE /gotapi/connection/bluetooth</a>
 
 ### 種別
 one-shot
@@ -228,11 +228,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -243,7 +243,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-connection-bluetooth-discoverable">PUT /gotapi/connection/bluetooth/discoverable</a>
+## <a name="connectionBluetoothDiscoverablePut">PUT /gotapi/connection/bluetooth/discoverable</a>
 
 ### 種別
 one-shot
@@ -262,11 +262,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -277,7 +277,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-bluetooth-discoverable">DELETE /gotapi/connection/bluetooth/discoverable</a>
+## <a name="connectionBluetoothDiscoverableDelete">DELETE /gotapi/connection/bluetooth/discoverable</a>
 
 ### 種別
 one-shot
@@ -296,11 +296,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -311,7 +311,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-nfc">GET /gotapi/connection/nfc</a>
+## <a name="connectionNfcGet">GET /gotapi/connection/nfc</a>
 
 ### 種別
 one-shot
@@ -330,12 +330,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>NFC機能有効状態</b><br>NFC機能有効状態。<br>ON : true<br>OFF : false</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態。<br>ON : true<br>OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -347,7 +347,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-nfc">PUT /gotapi/connection/nfc</a>
+## <a name="connectionNfcPut">PUT /gotapi/connection/nfc</a>
 
 ### 種別
 one-shot
@@ -366,11 +366,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -381,7 +381,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-nfc">DELETE /gotapi/connection/nfc</a>
+## <a name="connectionNfcDelete">DELETE /gotapi/connection/nfc</a>
 
 ### 種別
 one-shot
@@ -400,11 +400,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -415,7 +415,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onblechange">GET /gotapi/connection/onBleChange</a>
+## <a name="connectionOnBleChangeGet">GET /gotapi/connection/onBleChange</a>
 
 ### 種別
 one-shot
@@ -436,13 +436,13 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>BLE機能有効状態</b><br>BLE機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">BLE機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -456,7 +456,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onblechange">PUT /gotapi/connection/onBleChange</a>
+## <a name="connectionOnBleChangePut">PUT /gotapi/connection/onBleChange</a>
 
 ### 種別
 event
@@ -478,11 +478,11 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -496,13 +496,13 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>BLE機能有効状態</b><br>BLE機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">BLE機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>BLE機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -516,7 +516,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onblechange">DELETE /gotapi/connection/onBleChange</a>
+## <a name="connectionOnBleChangeDelete">DELETE /gotapi/connection/onBleChange</a>
 
 ### 種別
 event
@@ -537,11 +537,11 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -552,7 +552,7 @@ BLE機能有効状態がONからOFFまたはOFFからONに変化したときに�
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onbluetoothchange">GET /gotapi/connection/onBluetoothChange</a>
+## <a name="connectionOnBluetoothChangeGet">GET /gotapi/connection/onBluetoothChange</a>
 
 ### 種別
 one-shot
@@ -573,13 +573,13 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>Bluetooth機能有効状態</b><br>Bluetooth機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -593,7 +593,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onbluetoothchange">PUT /gotapi/connection/onBluetoothChange</a>
+## <a name="connectionOnBluetoothChangePut">PUT /gotapi/connection/onBluetoothChange</a>
 
 ### 種別
 event
@@ -615,11 +615,11 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -633,13 +633,13 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>Bluetooth機能有効状態</b><br>Bluetooth機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">Bluetooth機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>Bluetooth機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -653,7 +653,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onbluetoothchange">DELETE /gotapi/connection/onBluetoothChange</a>
+## <a name="connectionOnBluetoothChangeDelete">DELETE /gotapi/connection/onBluetoothChange</a>
 
 ### 種別
 event
@@ -674,11 +674,11 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -689,7 +689,7 @@ Bluetooth機能有効状態がONからOFFまたはOFFからONに変化したと�
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onnfcchange">GET /gotapi/connection/onNfcChange</a>
+## <a name="connectionOnNfcChangeGet">GET /gotapi/connection/onNfcChange</a>
 
 ### 種別
 one-shot
@@ -710,13 +710,13 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>NFC機能有効状態</b><br>NFC機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -730,7 +730,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onnfcchange">PUT /gotapi/connection/onNfcChange</a>
+## <a name="connectionOnNfcChangePut">PUT /gotapi/connection/onNfcChange</a>
 
 ### 種別
 event
@@ -752,11 +752,11 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -770,13 +770,13 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>NFC機能有効状態</b><br>NFC機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">NFC機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>NFC機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -790,7 +790,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onnfcchange">DELETE /gotapi/connection/onNfcChange</a>
+## <a name="connectionOnNfcChangeDelete">DELETE /gotapi/connection/onNfcChange</a>
 
 ### 種別
 event
@@ -811,11 +811,11 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -826,7 +826,7 @@ NFC機能有効状態がONからOFFまたはOFFからONに変化したときに�
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-onwifichange">GET /gotapi/connection/onWifiChange</a>
+## <a name="connectionOnWifiChangeGet">GET /gotapi/connection/onWifiChange</a>
 
 ### 種別
 one-shot
@@ -847,13 +847,13 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>WIFI機能有効状態</b><br>WIFI機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -867,7 +867,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   }
 }</pre>
 
-## <a name="put--gotapi-connection-onwifichange">PUT /gotapi/connection/onWifiChange</a>
+## <a name="connectionOnWifiChangePut">PUT /gotapi/connection/onWifiChange</a>
 
 ### 種別
 event
@@ -889,11 +889,11 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -907,13 +907,13 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>WIFI機能有効状態</b><br>WIFI機能有効状態<br>ON: true<br>OFF: false</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">接続情報</td><td>connectStatus</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態<br>ON: true<br>OFF: false</td></tr>
     </tbody>
 </table>
 
@@ -927,7 +927,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   }
 }</pre>
 
-## <a name="delete--gotapi-connection-onwifichange">DELETE /gotapi/connection/onWifiChange</a>
+## <a name="connectionOnWifiChangeDelete">DELETE /gotapi/connection/onWifiChange</a>
 
 ### 種別
 event
@@ -948,11 +948,11 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -963,7 +963,7 @@ WIFI機能有効状態がONからOFFまたはOFFからONに変化したときに
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-connection-wifi">GET /gotapi/connection/wifi</a>
+## <a name="connectionWifiGet">GET /gotapi/connection/wifi</a>
 
 ### 種別
 one-shot
@@ -982,12 +982,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">enable</td><td>boolean</td><td>Yes</td><td><b>WIFI機能有効状態</b><br>WIFI機能有効状態。<br>ON : true<br>OFF : false</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">WIFI機能有効状態</td><td>enable</td><td>boolean</td><td>Yes</td><td>WIFI機能有効状態。<br>ON : true<br>OFF : false</td></tr>
     </tbody>
 </table>
 
@@ -999,7 +999,7 @@ one-shot
   "enable" : true
 }</pre>
 
-## <a name="put--gotapi-connection-wifi">PUT /gotapi/connection/wifi</a>
+## <a name="connectionWifiPut">PUT /gotapi/connection/wifi</a>
 
 ### 種別
 one-shot
@@ -1018,11 +1018,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -1033,7 +1033,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-connection-wifi">DELETE /gotapi/connection/wifi</a>
+## <a name="connectionWifiDelete">DELETE /gotapi/connection/wifi</a>
 
 ### 種別
 one-shot
@@ -1052,11 +1052,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td><b>処理結果</b><br>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムの名前</b><br></td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td><b>DeviceConnectシステムのバージョン名</b><br></td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td><b>レスポンスに対する署名</b><br>アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

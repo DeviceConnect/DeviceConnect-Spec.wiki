@@ -5,22 +5,22 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-battery">GET /gotapi/battery</a></td><td>スマートデバイスのバッテリー情報を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-battery-charging">GET /gotapi/battery/charging</a></td><td>スマートデバイスの充電状態フラグを取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-battery-chargingtime">GET /gotapi/battery/chargingTime</a></td><td>スマートデバイスの充電完了時間を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-battery-dischargingtime">GET /gotapi/battery/dischargingTime</a></td><td>スマートデバイスの放電完了時間を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-battery-level">GET /gotapi/battery/level</a></td><td>スマートデバイスのバッテリー残量を取得する。</td></tr>
-        <tr><td><a href="#get--gotapi-battery-onbatterychange">GET /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリー状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-battery-onbatterychange">PUT /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリーの状態が変化したことを通知する。</td></tr>
-        <tr><td><a href="#delete--gotapi-battery-onbatterychange">DELETE /gotapi/battery/onBatteryChange</a></td><td>当該イベントの通知を停止する。</td></tr>
-        <tr><td><a href="#get--gotapi-battery-onchargingchange">GET /gotapi/battery/onChargingChange</a></td><td>スマートデバイスのバッテリー充電状態変化通知イベントを取得する。</td></tr>
-        <tr><td><a href="#put--gotapi-battery-onchargingchange">PUT /gotapi/battery/onChargingChange</a></td><td>スマートフォンもしくは周辺機器へ他方のスマートデバイスのバッテリーの充電状態が変化したことを通知する。</td></tr>
-        <tr><td><a href="#delete--gotapi-battery-onchargingchange">DELETE /gotapi/battery/onChargingChange</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#batteryGet">GET /gotapi/battery</a></td><td>スマートデバイスのバッテリー情報を取得する。</td></tr>
+        <tr><td><a href="#batteryChargingGet">GET /gotapi/battery/charging</a></td><td>スマートデバイスの充電状態フラグを取得する。</td></tr>
+        <tr><td><a href="#batteryChargingTimeGet">GET /gotapi/battery/chargingTime</a></td><td>スマートデバイスの充電完了時間を取得する。</td></tr>
+        <tr><td><a href="#batteryDischargingTimeGet">GET /gotapi/battery/dischargingTime</a></td><td>スマートデバイスの放電完了時間を取得する。</td></tr>
+        <tr><td><a href="#batteryLevelGet">GET /gotapi/battery/level</a></td><td>スマートデバイスのバッテリー残量を取得する。</td></tr>
+        <tr><td><a href="#batteryOnBatteryChangeGet">GET /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリー状態変化通知イベントを取得する。</td></tr>
+        <tr><td><a href="#batteryOnBatteryChangePut">PUT /gotapi/battery/onBatteryChange</a></td><td>スマートデバイスのバッテリーの状態が変化したことを通知する。</td></tr>
+        <tr><td><a href="#batteryOnBatteryChangeDelete">DELETE /gotapi/battery/onBatteryChange</a></td><td>当該イベントの通知を停止する。</td></tr>
+        <tr><td><a href="#batteryOnChargingChangeGet">GET /gotapi/battery/onChargingChange</a></td><td>スマートデバイスのバッテリー充電状態変化通知イベントを取得する。</td></tr>
+        <tr><td><a href="#batteryOnChargingChangePut">PUT /gotapi/battery/onChargingChange</a></td><td>スマートフォンもしくは周辺機器へ他方のスマートデバイスのバッテリーの充電状態が変化したことを通知する。</td></tr>
+        <tr><td><a href="#batteryOnChargingChangeDelete">DELETE /gotapi/battery/onChargingChange</a></td><td>当該イベントの通知を停止する。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-battery">GET /gotapi/battery</a>
+## <a name="batteryGet">GET /gotapi/battery</a>
 
 ### 種別
 one-shot
@@ -41,15 +41,15 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">level</td><td>float</td><td>No</td><td><b>バッテリー残量。</b><br>範囲: 0.0 <= level <= 1.0</td></tr>
-        <tr><td colspan="1">chargingTime</td><td>long</td><td>No</td><td><b>完全充電までの時間(秒)。</b><br>満充電、または非充電中の場合は0。<br>システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
-        <tr><td colspan="1">charging</td><td>boolean</td><td>Yes</td><td><b>充電状態フラグ。</b><br>充電中:true<br>非充電中:false</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">dischargingTime</td><td>long</td><td>No</td><td><b>完全放電までの時間(秒)。</b><br>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">充電状態フラグ</td><td>charging</td><td>boolean</td><td>Yes</td><td>充電中:true<br>非充電中:false</td></tr>
+        <tr><td colspan="1">完全充電までの時間 (秒)</td><td>chargingTime</td><td>long</td><td>No</td><td>満充電、または非充電中の場合は0。<br>システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
+        <tr><td colspan="1">完全放電までの時間 (秒)</td><td>dischargingTime</td><td>long</td><td>No</td><td>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE</td></tr>
+        <tr><td colspan="1">バッテリー残量</td><td>level</td><td>float</td><td>No</td><td>範囲: 0.0 <= level <= 1.0</td></tr>
     </tbody>
 </table>
 
@@ -64,7 +64,7 @@ one-shot
   "level" : 0.8
 }</pre>
 
-## <a name="get--gotapi-battery-charging">GET /gotapi/battery/charging</a>
+## <a name="batteryChargingGet">GET /gotapi/battery/charging</a>
 
 ### 種別
 one-shot
@@ -83,12 +83,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">charging</td><td>boolean</td><td>Yes</td><td><b>充電状態フラグ</b><br>充電中:true<br>非充電中:false</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">充電状態フラグ</td><td>charging</td><td>boolean</td><td>Yes</td><td>充電中:true<br>非充電中:false</td></tr>
     </tbody>
 </table>
 
@@ -100,7 +100,7 @@ one-shot
   "charging" : true
 }</pre>
 
-## <a name="get--gotapi-battery-chargingtime">GET /gotapi/battery/chargingTime</a>
+## <a name="batteryChargingTimeGet">GET /gotapi/battery/chargingTime</a>
 
 ### 種別
 one-shot
@@ -119,12 +119,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">chargingTime</td><td>long</td><td>Yes</td><td><b>完全充電までの時間(秒)。</b><br>満充電、または非充電中の場合は0。システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">完全充電までの時間 (秒)</td><td>chargingTime</td><td>long</td><td>Yes</td><td>満充電、または非充電中の場合は0。システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
     </tbody>
 </table>
 
@@ -136,7 +136,7 @@ one-shot
   "chargingTime" : 10
 }</pre>
 
-## <a name="get--gotapi-battery-dischargingtime">GET /gotapi/battery/dischargingTime</a>
+## <a name="batteryDischargingTimeGet">GET /gotapi/battery/dischargingTime</a>
 
 ### 種別
 one-shot
@@ -155,12 +155,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">dischargingTime</td><td>long</td><td>Yes</td><td><b>完全放電までの時間(秒)。</b><br>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">完全放電までの時間 (秒)</td><td>dischargingTime</td><td>long</td><td>Yes</td><td>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
     </tbody>
 </table>
 
@@ -172,7 +172,7 @@ one-shot
   "dischargingTime" : 0
 }</pre>
 
-## <a name="get--gotapi-battery-level">GET /gotapi/battery/level</a>
+## <a name="batteryLevelGet">GET /gotapi/battery/level</a>
 
 ### 種別
 one-shot
@@ -191,12 +191,12 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">level</td><td>float</td><td>Yes</td><td><b>バッテリー残量。</b><br>範囲: 0.0 <= level <= 1.0</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="1">バッテリー残量</td><td>level</td><td>float</td><td>Yes</td><td>範囲: 0.0 <= level <= 1.0</td></tr>
     </tbody>
 </table>
 
@@ -208,7 +208,7 @@ one-shot
   "level" : 0.8
 }</pre>
 
-## <a name="get--gotapi-battery-onbatterychange">GET /gotapi/battery/onBatteryChange</a>
+## <a name="batteryOnBatteryChangeGet">GET /gotapi/battery/onBatteryChange</a>
 
 ### 種別
 one-shot
@@ -229,15 +229,15 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">battery</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">chargingTime</td><td>long</td><td>Yes</td><td><b>完全充電までの時間(秒)。</b><br>満充電、または非充電中の場合は0。<br>システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td></td><td colspan="1">dischargingTime</td><td>long</td><td>Yes</td><td><b>完全放電までの時間(秒)。</b><br>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td></td><td colspan="1">level</td><td>float</td><td>Yes</td><td><b>バッテリー残量。</b><br>範囲: 0.0 <= level <= 1.0</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">バッテリー情報</td><td>battery</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">完全充電までの時間 (秒)</td><td>chargingTime</td><td>long</td><td>Yes</td><td>満充電、または非充電中の場合は0。<br>システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
+        <tr><td></td><td colspan="1">完全放電までの時間 (秒)</td><td>dischargingTime</td><td>long</td><td>Yes</td><td>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
+        <tr><td></td><td colspan="1">バッテリー残量</td><td>level</td><td>float</td><td>Yes</td><td>範囲: 0.0 <= level <= 1.0</td></tr>
     </tbody>
 </table>
 
@@ -253,7 +253,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-battery-onbatterychange">PUT /gotapi/battery/onBatteryChange</a>
+## <a name="batteryOnBatteryChangePut">PUT /gotapi/battery/onBatteryChange</a>
 
 ### 種別
 event
@@ -275,11 +275,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -293,15 +293,15 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">battery</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">chargingTime</td><td>long</td><td>Yes</td><td><b>完全充電までの時間(秒)。</b><br>満充電、または非充電中の場合は0。<br>システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td></td><td colspan="1">dischargingTime</td><td>long</td><td>Yes</td><td><b>完全放電までの時間(秒)。</b><br>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
-        <tr><td></td><td colspan="1">level</td><td>float</td><td>Yes</td><td><b>バッテリー残量。</b><br>範囲: 0.0 <= level <= 1.0</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">バッテリー情報</td><td>battery</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">完全充電までの時間 (秒)</td><td>chargingTime</td><td>long</td><td>Yes</td><td>満充電、または非充電中の場合は0。<br>システムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
+        <tr><td></td><td colspan="1">完全放電までの時間 (秒)</td><td>dischargingTime</td><td>long</td><td>Yes</td><td>充電中、またはシステムとして取得出来ない場合はNumber.MAX_VALUE。</td></tr>
+        <tr><td></td><td colspan="1">バッテリー残量</td><td>level</td><td>float</td><td>Yes</td><td>範囲: 0.0 <= level <= 1.0</td></tr>
     </tbody>
 </table>
 
@@ -317,7 +317,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-battery-onbatterychange">DELETE /gotapi/battery/onBatteryChange</a>
+## <a name="batteryOnBatteryChangeDelete">DELETE /gotapi/battery/onBatteryChange</a>
 
 ### 種別
 event
@@ -336,11 +336,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -351,7 +351,7 @@ event
   "version" : "1.0.0"
 }</pre>
 
-## <a name="get--gotapi-battery-onchargingchange">GET /gotapi/battery/onChargingChange</a>
+## <a name="batteryOnChargingChangeGet">GET /gotapi/battery/onChargingChange</a>
 
 ### 種別
 one-shot
@@ -372,13 +372,13 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">battery</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">charging</td><td>boolean</td><td>Yes</td><td><b>充電状態フラグ</b><br>充電中:true<br>非充電中:false</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">バッテリー情報</td><td>battery</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">充電状態フラグ</td><td>charging</td><td>boolean</td><td>Yes</td><td>充電中:true<br>非充電中:false</td></tr>
     </tbody>
 </table>
 
@@ -392,7 +392,7 @@ one-shot
   }
 }</pre>
 
-## <a name="put--gotapi-battery-onchargingchange">PUT /gotapi/battery/onChargingChange</a>
+## <a name="batteryOnChargingChangePut">PUT /gotapi/battery/onChargingChange</a>
 
 ### 種別
 event
@@ -414,11 +414,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -432,13 +432,13 @@ event
 ### イベント
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
-        <tr><td colspan="2">serviceId</td><td>string</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="2">interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
-        <tr><td colspan="2">battery</td><td>object</td><td>Yes</td><td></td></tr>
-        <tr><td></td><td colspan="1">charging</td><td>boolean</td><td>Yes</td><td><b>充電状態フラグ</b><br>充電中:true<br>非充電中:false</td></tr>
-        <tr><td colspan="2">profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">サービスID</td><td>serviceId</td><td>string</td><td>Yes</td><td>イベントを送信したサービスのID</td></tr>
+        <tr><td colspan="2">プロファイル名</td><td>profile</td><td>string</td><td>Yes</td><td>プロファイル名。</td></tr>
+        <tr><td colspan="2">インターフェース名</td><td>interface</td><td>string</td><td>Yes</td><td>インターフェース名。</td></tr>
+        <tr><td colspan="2">アトリビュート名</td><td>attribute</td><td>string</td><td>Yes</td><td>アトリビュート名。</td></tr>
+        <tr><td colspan="2">バッテリー情報</td><td>battery</td><td>object</td><td>Yes</td><td></td></tr>
+        <tr><td></td><td colspan="1">充電状態フラグ</td><td>charging</td><td>boolean</td><td>Yes</td><td>充電中:true<br>非充電中:false</td></tr>
     </tbody>
 </table>
 
@@ -452,7 +452,7 @@ event
   }
 }</pre>
 
-## <a name="delete--gotapi-battery-onchargingchange">DELETE /gotapi/battery/onChargingChange</a>
+## <a name="batteryOnChargingChangeDelete">DELETE /gotapi/battery/onChargingChange</a>
 
 ### 種別
 event
@@ -471,11 +471,11 @@ event
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0:正常応答<br>0以外:異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 

@@ -5,15 +5,15 @@
 <table>
     <tbody>
         <tr><th>API</th><th>概要</th></tr>
-        <tr><td><a href="#get--gotapi-light">GET /gotapi/light</a></td><td>ライトを識別するIDなどを取得するAPI。</td></tr>
-        <tr><td><a href="#post--gotapi-light">POST /gotapi/light</a></td><td>ライトを点灯するAPI。</td></tr>
-        <tr><td><a href="#put--gotapi-light">PUT /gotapi/light</a></td><td>ライトのステータスを変更するAPI。</td></tr>
-        <tr><td><a href="#delete--gotapi-light">DELETE /gotapi/light</a></td><td>ライトを消灯するAPI。</td></tr>
+        <tr><td><a href="#lightGet">GET /gotapi/light</a></td><td>ライトを識別するIDなどを取得するAPI。</td></tr>
+        <tr><td><a href="#lightPost">POST /gotapi/light</a></td><td>ライトを点灯するAPI。</td></tr>
+        <tr><td><a href="#lightPut">PUT /gotapi/light</a></td><td>ライトのステータスを変更するAPI。</td></tr>
+        <tr><td><a href="#lightDelete">DELETE /gotapi/light</a></td><td>ライトを消灯するAPI。</td></tr>
     </tbody>
 </table>
 
 
-## <a name="get--gotapi-light">GET /gotapi/light</a>
+## <a name="lightGet">GET /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -34,16 +34,16 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="2">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="2">result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="2">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="2">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="2">lights</td><td>array(object)</td><td>Yes</td><td><b>ライト一覧</b><br>ライト一覧を格納する配列。</td></tr>
-        <tr><td></td><td colspan="1">lightId</td><td>string</td><td>Yes</td><td><b>ライトID</b><br>ライトを識別するID。</td></tr>
-        <tr><td></td><td colspan="1">name</td><td>string</td><td>Yes</td><td><b>ライト名</b><br>ライト名。</td></tr>
-        <tr><td></td><td colspan="1">on</td><td>boolean</td><td>Yes</td><td><b>ライトの点灯状態</b><br>ライトの点灯状態を示す。<br>true: 点灯<br>false: 消灯</td></tr>
-        <tr><td></td><td colspan="1">config</td><td>string</td><td>Yes</td><td><b>コンフィグ</b><br>ライトに設定がある場合には、ここに文字列としてデータが格納されている。</td></tr>
-        <tr><td colspan="2">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="2">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="2">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="2">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="2">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="2">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><td colspan="2">ライト一覧</td><td>lights</td><td>array(object)</td><td>Yes</td><td>ライト一覧を格納する配列。</td></tr>
+        <tr><td></td><td colspan="1">ライトID</td><td>lightId</td><td>string</td><td>Yes</td><td>ライトを識別するID。</td></tr>
+        <tr><td></td><td colspan="1">ライト名</td><td>name</td><td>string</td><td>Yes</td><td>ライト名。</td></tr>
+        <tr><td></td><td colspan="1">ライトの点灯状態</td><td>on</td><td>boolean</td><td>Yes</td><td>ライトの点灯状態を示す。<br>true: 点灯<br>false: 消灯</td></tr>
+        <tr><td></td><td colspan="1">コンフィグ</td><td>config</td><td>string</td><td>Yes</td><td>ライトに設定がある場合には、ここに文字列としてデータが格納されている。</td></tr>
     </tbody>
 </table>
 
@@ -65,7 +65,7 @@ one-shot
   } ]
 }</pre>
 
-## <a name="post--gotapi-light">POST /gotapi/light</a>
+## <a name="lightPost">POST /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -88,11 +88,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -103,7 +103,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="put--gotapi-light">PUT /gotapi/light</a>
+## <a name="lightPut">PUT /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -129,11 +129,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
@@ -144,7 +144,7 @@ one-shot
   "version" : "1.0.0"
 }</pre>
 
-## <a name="delete--gotapi-light">DELETE /gotapi/light</a>
+## <a name="lightDelete">DELETE /gotapi/light</a>
 
 ### 種別
 one-shot
@@ -164,11 +164,11 @@ one-shot
 ### レスポンス
 <table>
     <tbody>
-        <tr><th colspan="1">物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
-        <tr><td colspan="1">result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
-        <tr><td colspan="1">product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
-        <tr><td colspan="1">version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
-        <tr><td colspan="1">hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
+        <tr><th colspan="1">論理名</th><th>物理名</th><th>データ型</th><th>必須</th><th>説明</th></tr>
+        <tr><td colspan="1">処理結果</td><td>result</td><td>integer</td><td>Yes</td><td>0: 正常応答<br>0以外: 異常応答</td></tr>
+        <tr><td colspan="1">システム名</td><td>product</td><td>string</td><td>Yes</td><td>DeviceConnectシステムの名前。</td></tr>
+        <tr><td colspan="1">システムバージョン</td><td>version</td><td>string</td><td>Yes</td><td>DeviceConnectシステムのバージョン名。</td></tr>
+        <tr><td colspan="1">署名</td><td>hmac</td><td>string</td><td>No</td><td>レスポンスに対する署名。アプリケーション側から事前にHMACキーを共有されていた場合は必須。</td></tr>
     </tbody>
 </table>
 
